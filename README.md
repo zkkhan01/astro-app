@@ -1,4 +1,4 @@
-# Astronaut Monitoring — Pro Demo
+# Astronaut Monitoring
 
 ## One-click
 - **Windows**: double-click `start.bat`
